@@ -1,18 +1,29 @@
 {
-  "name": "dotika-unilu",
+  "name": "dotika",
   "owner": {
     "name": "Dotika"
   },
   "metadata": {
-    "description": "Plugins Claude de l'AI Dev Factory — Université du Luxembourg × Dotika."
+    "description": "Plugins Claude fournis par Dotika pour l'AI Dev Factory de l'Université du Luxembourg."
   },
   "plugins": [
     {
-      "name": "ai-dev-factory-spec",
-      "source": "./plugins/ai-dev-factory-spec",
-      "description": "Spec stage of the AI Dev Factory (Université du Luxembourg × Dotika): validate existing knowledge, extend the scope and grill the PRD.",
-      "version": "1.3.1",
-      "author": { "name": "Dotika" }
+      "name": "dotika-ai-dev-factory-spec",
+      "source": "./plugins/dotika-ai-dev-factory-spec",
+      "description": "Spec stage of the AI Dev Factory (Université du Luxembourg × Dotika): existing product (elicitation) or new application (scope map, challenge, PRD draft), then extend the scope and grill the PRD.",
+      "version": "1.5.0",
+      "author": {
+        "name": "Dotika"
+      }
+    },
+    {
+      "name": "dotika-design",
+      "source": "./plugins/dotika-design",
+      "description": "Design toolkit for University of Luxembourg projects: extract a complete design system from a codebase into a Design System artifact, plus Impeccable (design critique, audit, polish), Emil Kowalski's design-engineering and animation skills, and Remotion best practices for programmatic video, plus four Dotika skills for striking work: art-direction, landing-page, mobile-prototype and 3d-scene.",
+      "version": "0.3.0",
+      "author": {
+        "name": "Dotika"
+      }
     }
   ]
 }
