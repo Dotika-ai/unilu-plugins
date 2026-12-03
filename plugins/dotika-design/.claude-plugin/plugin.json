@@ -1,0 +1,9 @@
+{
+  "name": "dotika-design",
+  "description": "Design toolkit for University of Luxembourg projects: extract a complete design system from a codebase into a Design System artifact, plus Impeccable (design critique, audit, polish), Emil Kowalski's design-engineering and animation skills, and Remotion best practices for programmatic video, plus four Dotika skills for striking work: art-direction, landing-page, mobile-prototype and 3d-scene.",
+  "version": "0.3.0",
+  "author": {
+    "name": "Dotika"
+  },
+  "license": "SEE LICENSE IN THIRD_PARTY_NOTICES.md"
+}
